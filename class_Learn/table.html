@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Selectors Example</title>
+
+<style>
+
+    /* Universal Selector */
+    *{
+        font-family:Times New Roman;
+    }
+
+    /* Element Selector */
+    h2{
+        color:red !important;
+    }
+
+    /* Class Selector */
+    .Babin{
+        color:purple;
+    }
+
+    /* ID Selector */
+    #abin{
+        color:orange;
+    }
+
+    /* Group Selector */
+    h1,h3{
+        background-color: lightyellow;
+    }
+
+    /* Descendant Selector */
+    div p{
+        color:blue;
+    }
+
+    /* Child Selector */
+    ul > li{
+        color:green;
+    }
+
+    /* Adjacent Sibling Selector */
+    h5 + p{
+        color:red;
+    }
+
+    /* General Sibling Selector */
+    h6 ~ p{
+        background-color: lightgray;
+    }
+
+    /* Attribute Selector */
+    input[type="text"]{
+        border:2px solid blue;
+    }
+
+    /* Pseudo-class Selector */
+    a:hover{
+        color:rgb(213, 68, 68);
+    }
+
+    /* Pseudo-element Selector */
+    p::first-letter{
+        font-size:30px;
+        color:brown;
+    }
+
+</style>
+</head>
+
+<body>
+
+    <table border="1">
+        <tr>
+            <th colspan="2">Name</th>
+            <th>Age</th>
+            <th>Address</th>
+        </tr>
+
+        <tr>
+            <td>Babin Ghimire</td>
+            <td>Hi</td>
+            <td>20</td>
+            <td>123 Main St</td>
+        </tr>
+
+        <tr>
+            <td>Sudesh</td>
+            <td>Bhattarai</td>
+            <td>25</td>
+            <td>456 Oak Ave</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <form>
+        Name:
+        <input type="text" name="name" placeholder="Enter your name">
+        <br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <br>
+
+    <a href="#">Hover over me</a>
+
+    <p>Click me if you want better CSS styling.</p>
+
+    <!-- Inline Style -->
+    <h1 style="color:blue;">This is a heading</h1>
+
+    <!-- Element Selector -->
+    <h2>This is Internal Style</h2>
+
+    <!-- Group Selector -->
+    <h3>This is External CSS</h3>
+
+    <!-- Inline Style -->
+    <h2 style="color:green;">This is Inline Style</h2>
+
+    <!-- Class + ID Selector -->
+    <h4 class="Babin" id="abin">
+        This is Class and ID Selector
+    </h4>
+
+    <hr>
+
+    <!-- Descendant Selector -->
+    <div>
+        <p>This paragraph is inside div.</p>
+    </div>
+
+    <hr>
+
+    <!-- Child Selector -->
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <hr>
+
+    <!-- Adjacent Sibling Selector -->
+    <h5>Adjacent Sibling Example</h5>
+    <p>This paragraph comes immediately after h5.</p>
+
+    <hr>
+
+    <!-- General Sibling Selector -->
+    <h6>General Sibling Example</h6>
+    <div>Some div</div>
+    <p>Paragraph 1 after h6.</p>
+    <p>Paragraph 2 after h6.</p>
+
+</body>
+</html>
